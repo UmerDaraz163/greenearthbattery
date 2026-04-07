@@ -13,14 +13,14 @@ const contactInfo = [
   {
     icon: Phone,
     title: "Phone",
-    details: ["+92 300 1234567", "+92 345 6789012"],
-    action: "tel:+923001234567",
+    details: ["+92 344 919 1797"],
+    action: "tel:+923449191797",
   },
   {
     icon: Mail,
     title: "Email",
-    details: ["info@greenearthlithiumionbattery.com", "sales@greenearthlithiumionbattery.com"],
-    action: "mailto:info@greenearthlithiumionbattery.com",
+    details: ["zubair@greenearthbattery.com"],
+    action: "mailto:zubair@greenearthbattery.com",
   },
   {
     icon: MapPin,
@@ -107,7 +107,7 @@ export default function ContactPage() {
                     </div>
                   </div>
                   <a
-                    href="https://wa.me/923001234567"
+                    href="https://wa.me/923449191797"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="mt-4 block w-full py-3 px-4 rounded-xl bg-primary-foreground text-primary font-medium text-center hover:bg-primary-foreground/90 transition-colors"

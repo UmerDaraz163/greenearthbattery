@@ -62,7 +62,7 @@ export default function AboutPage() {
               </div>
               <div className="relative aspect-video lg:aspect-square rounded-2xl overflow-hidden">
                 <Image
-                  src="/images/about-hero.jpg"
+                  src="/images/GEBTeam.png"
                   alt="Green Earth Battery Team"
                   fill
                   className="object-cover"

@@ -77,12 +77,12 @@ export function Footer() {
             <ul className="mt-4 space-y-3">
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 opacity-70 shrink-0 mt-0.5" />
-                <span className="text-sm opacity-70">Mardan, KPK, Pakistan</span>
+                <span className="text-sm opacity-70">PRC PLAZA SHOP.1 MARDAN, KPK, Pakistan</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="h-5 w-5 opacity-70 shrink-0" />
-                <a href="tel:+923449191797" className="text-sm opacity-70 hover:opacity-100 transition-opacity">
-                  +92 344 919 1797
+                <a href="tel:+923318233047" className="text-sm opacity-70 hover:opacity-100 transition-opacity">
+                  +92 331 823 3047
                 </a>
               </li>
               <li className="flex items-center gap-3">

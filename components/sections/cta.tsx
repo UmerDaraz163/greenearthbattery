@@ -73,7 +73,7 @@ export function CTASection() {
                   <ArrowRight className="h-4 w-4" />
                 </Link>
               </Button>
-              <Button asChild size="lg" variant="outline" className="text-base border-primary-foreground/20 text-primary-foreground hover:bg-primary-foreground/10">
+              <Button asChild size="lg" variant="outline" className="text-base border-primary-foreground/10 text-primary-foreground hover:bg-primary-foreground/10 bg-primary-foreground/10">
                 <Link href="/products">View Products</Link>
               </Button>
             </div>
@@ -90,8 +90,8 @@ export function CTASection() {
                 <Phone className="h-6 w-6" />
               </div>
               <h3 className="font-semibold mb-1">Call Us</h3>
-              <a href="tel:+923001234567" className="text-sm opacity-90 hover:opacity-100 transition-opacity">
-                +92 300 1234567
+              <a href="tel:+923318233047" className="text-sm opacity-90 hover:opacity-100 transition-opacity">
+                +92 331 823 3047
               </a>
             </div>
 
@@ -121,7 +121,7 @@ export function CTASection() {
               </div>
               <h3 className="font-semibold mb-1">Visit Us</h3>
               <p className="text-sm opacity-90">
-                Mardan, KPK, Pakistan
+                PRC PLAZA SHOP.1 MARDAN, KPK, Pakistan
               </p>
             </div>
           </div>

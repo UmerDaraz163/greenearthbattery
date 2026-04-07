@@ -13,8 +13,8 @@ const contactInfo = [
   {
     icon: Phone,
     title: "Phone",
-    details: ["+92 344 919 1797"],
-    action: "tel:+923449191797",
+    details: ["+92 331 823 3047"],
+    action: "tel:+923318233047",
   },
   {
     icon: Mail,
@@ -25,8 +25,8 @@ const contactInfo = [
   {
     icon: MapPin,
     title: "Address",
-    details: ["Green Earth Lithium Ion Battery", "Main Road, Mardan, KPK, Pakistan"],
-    action: "https://maps.google.com",
+    details: ["PRC PLAZA SHOP.1 MARDAN, KPK, Pakistan"],
+    action: "",
   },
   {
     icon: Clock,
@@ -107,7 +107,7 @@ export default function ContactPage() {
                     </div>
                   </div>
                   <a
-                    href="https://wa.me/923449191797"
+                    href="https://wa.me/+923318233047"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="mt-4 block w-full py-3 px-4 rounded-xl bg-primary-foreground text-primary font-medium text-center hover:bg-primary-foreground/90 transition-colors"

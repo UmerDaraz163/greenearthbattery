@@ -1,4 +1,5 @@
 import Link from "next/link"
+import Image from "next/image"
 import { Battery, Mail, Phone, MapPin, Facebook, Instagram, MessageCircle } from "lucide-react"
 
 const navigation = {
@@ -30,9 +31,13 @@ export function Footer() {
           {/* Brand */}
           <div className="lg:col-span-1">
             <Link href="/" className="flex items-center gap-2">
-              <div className="flex items-center justify-center w-10 h-10 rounded-lg bg-gradient-to-br from-green-500 to-green-600">
-                <Battery className="h-6 w-6 text-white" />
-              </div>
+              <Image
+                src="/logo.png"
+                alt="Green Earth Logo"
+                width={40}
+                height={40}
+                className="rounded-lg"
+              />
               <div className="flex flex-col">
                 <span className="text-lg font-bold leading-tight">Green Earth</span>
                 <span className="text-xs opacity-70 leading-tight">greenearthbattery.com</span>

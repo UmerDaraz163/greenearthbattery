@@ -223,7 +223,11 @@ export function ProductsGallery() {
                     </span>
                   ))}
                 </div>
-                <Button variant="outline" className="w-full flex items-center justify-center gap-2">
+                <Button
+                  variant="outline"
+                  className="w-full flex items-center justify-center gap-2"
+                  onClick={() => window.open(`whatsapp://send?phone=923318233047&text=Hi, I'm interested in ${product.name}`, '_blank')}
+                >
                   <Info className="h-4 w-4" />
                   Inquire Now
                 </Button>

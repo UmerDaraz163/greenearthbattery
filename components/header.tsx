@@ -2,6 +2,7 @@
 
 import { useState } from "react"
 import Link from "next/link"
+import Image from "next/image"
 import { Menu, X, Battery, Zap } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
@@ -21,9 +22,13 @@ export function Header() {
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 lg:px-8">
         <div className="flex lg:flex-1">
           <Link href="/" className="flex items-center gap-2 -m-1.5 p-1.5">
-            <div className="flex items-center justify-center w-10 h-10 rounded-lg bg-gradient-to-br from-green-500 to-green-600">
-              <Battery className="h-6 w-6 text-white" />
-            </div>
+            <Image
+              src="/logo.png"
+              alt="Green Earth Logo"
+              width={40}
+              height={40}
+              className="rounded-lg"
+            />
             <div className="flex flex-col">
               <span className="text-lg font-bold text-foreground leading-tight">Green Earth</span>
               <span className="text-xs text-muted-foreground leading-tight">greenearthbattery.com</span>
